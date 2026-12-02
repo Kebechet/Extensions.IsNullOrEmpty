@@ -7,6 +7,8 @@
 [![codecov](https://codecov.io/gh/Kebechet/Extensions.IsNullOrEmpty/graph/badge.svg)](https://codecov.io/gh/Kebechet/Extensions.IsNullOrEmpty)
 [![Twitter](https://img.shields.io/twitter/url/https/twitter.com/samuel_sidor.svg?style=social&label=Follow%20samuel_sidor)](https://x.com/samuel_sidor)
 
+> 💼 **Need a developer for a Blazor or .NET MAUI Blazor Hybrid app?** I wrote this package and contribute to .NET MAUI. [Contact me →](https://www.linkedin.com/in/samuel-sidor/)
+
 Small set of C# extension methods to check for null/empty/zero across common types.
 
 ## Install
